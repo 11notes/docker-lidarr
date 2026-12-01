@@ -11,7 +11,7 @@
     "version": "3.1.0"
   },
   "readme": {
-    "description": "Run Lidarr smaller, lightweight and more secure than ever",
+    "description": "run Lidarr rootles",
     "introduction": "Lidarr is a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new tracks from your favorite artists and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.",
     "parent": {
       "image": "11notes/alpine:stable"
@@ -22,5 +22,7 @@
     "comparison": {
       "image": "linuxserver/lidarr"
     }
-  }
+  },
+  "unraid": true,
+  "nobody": true
 }
